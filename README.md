@@ -11,6 +11,9 @@ At the same time, this project will automatically upload the **Comapny name**, *
 `pip install -r requirements.txt`
 2. Run **app.py** through `python app.py` command  
 ## Example Output
-![Example website]()  
-![Example Output]()  
-![Example result]()  
+- Website Page
+![Example website](https://github.com/Dylandutp/web-crawler-for-TWSE/blob/main/resource/example_website.png)
+- Example Output (executing screen)
+![Example Output](https://github.com/Dylandutp/web-crawler-for-TWSE/blob/main/resource/example_output.png)
+- Example Output (Local storage device)
+![Example result](https://github.com/Dylandutp/web-crawler-for-TWSE/blob/main/resource/example.png)
